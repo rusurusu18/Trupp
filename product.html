@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Linking External CSS  -->
+  <link rel="stylesheet" href="./Product/product.css" />
+  <!-- Title of page -->
+  <title>Product</title>
+</head>
+
+<body>
+  <!-- Header Section -->
+  <header class="header-section">
+    <!-- Company Logo -->
+    <a href="./home.html"><img src="./Home/images/team_logo.png" alt="Company Logo"></a>
+    <nav class="nav-bar">
+      <!-- Navigation Bar -->
+      <ul class="nav-links">
+        <li><a class="link-a" href="./home.html">Home</a></li>
+        <li><a class="link-a" style="color: #b68d4c; font-size: 22px;" href="./product.html">Product</a></li>
+        <li><a class="link-a" href="./blog.html">Blog</a></li>
+        <li><a class="link-a" href="./research.html">Research</a></li>
+        <li><a class="link-a" href="./aboutus.html">About</a></li>
+      </ul>
+    </nav>
+    <!-- Icon for Shopping cart and profile -->
+    <div class="nav-icon">
+      <!-- Svg for cart -->
+      <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="none" viewBox="0 0 24 24">
+        <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.4"
+          d="M5 4h1.5L9 16m0 0h8m-8 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm8 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm-8.5-3h9.25L19 7H7.312" />
+      </svg>
+      <!-- Svg for profile -->
+
+
+      <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
+        width="35" height="35" fill="currentColor" viewBox="0 0 24 24">
+        <path fill-rule="evenodd"
+          d="M7 2a2 2 0 0 0-2 2v1a1 1 0 0 0 0 2v1a1 1 0 0 0 0 2v1a1 1 0 1 0 0 2v1a1 1 0 1 0 0 2v1a1 1 0 1 0 0 2v1a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H7Zm3 8a3 3 0 1 1 6 0 3 3 0 0 1-6 0Zm-1 7a3 3 0 0 1 3-3h2a3 3 0 0 1 3 3 1 1 0 0 1-1 1h-6a1 1 0 0 1-1-1Z"
+          clip-rule="evenodd" />
+      </svg>
+      <span class="cart-index">0</span>
+    </div>
+    </div>
+  </header>
+  <div class="page-title">
+    Products
+  </div>
+
+  <!-- First Item section -->
+  <section class="item-section">
+    <!--
+    As every item has same structure so comments will only be provided to one of them it is similar for the other. 
+-->
+    <!-- Item 1 -->
+    <div class="item">
+      <!-- item img -->
+      <img src="./Product/watch_images/watch1.png" alt="Adyct Image" />
+      <h2>Adyct</h2> <!--Item name-->
+      <!--Item Describtion-->
+      <p class="product-Describtion">
+        <b>Glass Material</b>: Hardlex <br>
+        <b>Band Size</b>: 22mm <br>
+        <b>Band Material</b>: Leather <br>
+        <b>Case Material</b>: Aluminum <br>
+        <b>Color</b>: Brown
+      </p>
+      </p>
+      <div class="price">$500</div> <!--Item price-->
+      <button class="addtocart-button">Add To Cart</button><!--items add to cart-->
+    </div>
+    <!-- Item 2 -->
+
+    <div class="item">
+      <img src="./Product/watch_images/watch5.png" alt="Zeppelin Image" />
+      <h2>Zeppelin</h2>
+      <p class="product-Describtion">
+        <b>Glass Material</b>: Sapphire Crystal <br>
+        <b>Band Size</b>: 22mm <br>
+        <b>Band Material</b>: Leather <br>
+        <b>Case Material</b>: Stainless Steel <br>
+        <b>Color</b>: Black
+      </p>
+      <div class="price"><span class="orginal-price">$825</span><span class="discounted-price"> $577.5</span><span
+          id="special-offer"> (30% Discount)</span></div>
+      <button class="addtocart-button">Add To Cart</button>
+    </div>
+    <!-- Item 3 -->
+
+    <div class="item">
+      <img src="./Product/watch_images/watch3.png" alt="Kashmir Image" />
+      <h2>Kashmir</h2>
+      <p class="product-Describtion"><b>Glass Material</b>: Sapphire Crystal <br>
+        <b>Band Size</b>: 22mm <br>
+        <b>Band Material</b>: Leather <br>
+        <b>Case Material</b>: Stainless Steel <br>
+        <b>Color</b>: Russet
+      </p>
+      <div class="price">$550</div>
+      <button class="addtocart-button">Add To Cart</button>
+    </div>
+    <!-- Item 4 -->
+
+    <div class="item">
+      <img src="./Product/watch_images/watch11.png" alt="Aurora Image" />
+      <h2>Aurora</h2>
+      <p class="product-Describtion"><b>Glass Material</b>: Mineral Glass <br>
+        <b>Band Size</b>: 20mm <br>
+        <b>Band Material</b>: Stainless Steel <br>
+        <b>Case Material</b>: Stainless Steel <br>
+        <b>Color</b>: Dark Brown
+      </p>
+      <div class="price"><span class="orginal-price">$850</span><span class="discounted-price"> $595</span><span
+          id="special-offer"> (30% Discount)</span></div>
+      <button class="addtocart-button">Add To Cart</button>
+    </div>
+  </section>
+  <!-- Second Item section -->
+
+  <section class="item-section">
+    <!-- Item 5 -->
+
+    <div class="item">
+      <img src="./Product/watch_images/watch2.png" alt="Pulse Watch Image" />
+      <h2>Pulse</h2>
+      <p class="product-Describtion"><b>Glass Material</b>: Sapphire Crystal <br>
+        <b>Band Size</b>: 22mm <br>
+        <b>Band Material</b>: Stainless Steel <br>
+        <b>Case Material</b>: Stainless Steel <br>
+        <b>Color</b>: Grey
+      </p>
+      </p>
+      </p>
+      <div class="price">$875</div>
+      <button class="addtocart-button">Add To Cart</button>
+    </div>
+    <!-- Item 6-->
+
+    <div class="item">
+      <img src="./Product/watch_images/watch7.png" alt="Achilles watch Image" />
+      <h2>Achilles</h2>
+      <p class="product-Describtion"><b>Glass Material</b>: Sapphire Crystal <br>
+        <b>Band Size</b>: 22mm <br>
+        <b>Band Material</b>: Stainless Steel <br>
+        <b>Case Material</b>: Stainless Steel <br>
+        <b>Color</b>: Black
+      </p>
+      </p>
+      </p>
+      <div class="price">$750</div>
+      <button class="addtocart-button">Add To Cart</button>
+    </div>
+    <!-- Item 7 -->
+
+    <div class="item">
+      <img src="./Product/watch_images/watch4.png" alt="GNR-X Image" srcset="" />
+      <h2>GNR-X</h2>
+      <p class="product-Describtion"><b>Glass Material</b>: Mineral Glass <br>
+        <b>Band Size</b>: 22mm <br>
+        <b>Band Material</b>: Leather <br>
+        <b>Case Material</b>: Aluminum <br>
+        <b>Color</b>: Dark Redwood
+      </p>
+      </p>
+      </p>
+      <div class="price"><span class="orginal-price">$775</span><span class="discounted-price"> $542.5</span><span
+          id="special-offer"> (30% Discount)</span></div>
+      <button class="addtocart-button">Add To Cart</button>
+    </div>
+    <!-- Item 8 -->
+
+    <div class="item">
+      <img src="./Product/watch_images/watch8.png" alt="" srcset="" />
+      <h2>Floyd</h2>
+      <p class="product-Describtion"><b>Glass Material</b>: Hardlex <br>
+        <b>Band Size</b>: 22mm <br>
+        <b>Band Material</b>: Stainless Steel <br>
+        <b>Case Material</b>: Aluminum <br>
+        <b>Color</b>: Silver
+      </p>
+      </p>
+      </p>
+      <div class="price">$600</div>
+      <button class="addtocart-button">Add To Cart</button>
+    </div>
+  </section>
+  <!-- Third Item section -->
+
+  <section class="item-section">
+    <!-- Item 9 -->
+
+    <div class="item">
+      <img src="./Product/watch_images/watch10.png" alt="Rosie Image" />
+      <h2>Rosie</h2>
+      <p class="product-Describtion"><b>Glass Material</b>: Sapphire Crystal <br>
+        <b>Band Size</b>: 22mm <br>
+        <b>Band Material</b>: Steel and Wood <br>
+        <b>Case Material</b>: Stainless Steel <br>
+        <b>Color</b>: Brown
+      </p>
+      </p>
+      <div class="price">$625</div>
+      <button class="addtocart-button">Add To Cart</button>
+    </div>
+    <!-- Item 10 -->
+
+    <div class="item">
+      <img src="./Product/watch_images/watch6.png" alt="Zurich Image" />
+      <h2>Zurich</h2>
+      <p class="product-Describtion"><b>Glass Material</b>: Mineral Glass <br>
+        <b>Band Size</b>: 22mm <br>
+        <b>Band Material</b>: Stainless Steel <br>
+        <b>Case Material</b>: Stainless Steel <br>
+        <b>Color</b>: Dark Brown
+      </p>
+      </p>
+      <div class="price">$700</div>
+      <button class="addtocart-button">Add To Cart</button>
+    </div>
+    <!-- Item 11 -->
+
+    <div class="item">
+      <img src="./Product/watch_images/watch12.png" alt="" srcset="" />
+      <h2>Titan</h2>
+      <p class="product-Describtion"><b>Glass Material</b>: Sapphire Crystal <br>
+        <b>Band Size</b>: 22mm <br>
+        <b>Band Material</b>: Rubber <br>
+        <b>Case Material</b>: Aluminum <br>
+        <b>Color</b>: Midnight Navy.
+      </p>
+      </p>
+      <div class="price">$725</div>
+      <button class="addtocart-button">Add To Cart</button>
+    </div>
+    <!-- Item 12 -->
+
+    <div class="item">
+      <img src="./Product/watch_images/watch9.png" alt="Oceano" />
+      <h2>Oceano</h2>
+      <p class="product-Describtion"><b>Glass Material</b>: Hardlex <br>
+        <b>Band Size</b>: 22mm <br>
+        <b>Band Material</b>: Leather <br>
+        <b>Case Material</b>: Stainless Steel <br>
+        <b>Color</b>: Dark Blue
+      </p>
+      </p>
+      <div class="price">$775</div>
+      <button class="addtocart-button">Add To Cart</button>
+    </div>
+  </section>
+  <!-- Fourth Item section -->
+
+  <section class="item-section">
+    <!-- Item 13 -->
+
+    <div class="item">
+      <img src="./Product/watch_images/watch13.png" alt="Prasiddha Image" />
+      <h2>Prasiddha</h2>
+      <p class="product-Describtion"><b>Glass Material</b>: Sapphire Crystal <br>
+        <b>Band Size</b>: 22mm <br>
+        <b>Band Material</b>: Stainless Steel <br>
+        <b>Case Material</b>: Stainless Steel <br>
+        <b>Color</b>: Orange and Green
+      </p>
+      </p>
+      <div class="price">$900</div>
+      <button class="addtocart-button">Add To Cart</button>
+    </div>
+    <!-- Item 14 -->
+
+    <div class="item">
+      <img src="./Product/watch_images/watch14.png" alt="Poseidon Image" />
+      <h2>Poseidon</h2>
+      <p class="product-Describtion"><b>Glass Material</b>: Sapphire Crystal <br>
+        <b>Band Size</b>: 20mm <br>
+        <b>Band Material</b>: Leather <br>
+        <b>Case Material</b>: Aluminum <br>
+        <b>Color</b>: Purple
+      </p>
+      </p>
+      <div class="price">$650</div>
+      <button class="addtocart-button">Add To Cart</button>
+    </div>
+    <!-- Item 15 -->
+
+    <div class="item">
+      <img src="./Product/watch_images/watch15.png" alt="Poseidon-VGreen Image" />
+      <h2>Poseidon-VGreen</h2>
+      <p class="product-Describtion"><b>Glass Material</b>: Sapphire Crystal <br>
+        <b>Band Size</b>: 20mm <br>
+        <b>Band Material</b>: Leather <br>
+        <b>Case Material</b>: Aluminum <br>
+        <b>Color</b>: Green
+      </p>
+      </p>
+      <div class="price">$650</div>
+      <button class="addtocart-button">Add To Cart</button>
+    </div>
+    <!-- Item 16-->
+
+    <div class="item">
+      <img src="./Product/watch_images/ben10.png" alt="" srcset="" />
+      <h2>Ben 10</h2>
+      <p class="product-Describtion"><b>Glass Material</b>: Sapphire Crystal <br>
+        <b>Band Size</b>: 22mm <br>
+        <b>Band Material</b>: Stainless Steel <br>
+        <b>Case Material</b>: Stainless Steel <br>
+        <b>Color</b>: Black
+      </p>
+      </p>
+      <div class="price">$800</div>
+      <button class="addtocart-button">Add To Cart</button>
+    </div>
+  </section>
+
+
+  <footer class="footer">
+    <div class="footer-links">
+      <h3>Trupp Watches Pvt. Ltd.</h3>
+      <ul>
+        <li><a href="./product.html">Products</a></li>
+        <li><a href="./blog.html">Blog</a></li>
+        <li><a href="./research.html">Research</a></li>
+        <li><a href="./aboutus.html">About Us</a></li>
+        <li style="font-size: 10px;">Copyright © 2025, Trupp Watches Pvt. Ltd. All Rights Reserved.</li>
+      </ul>
+    </div>
+
+    <div class="footer-contact">
+      <h3>Contact Us</h3>
+      <p>Email: contact@truppwatches.com</p>
+      <p>Phone: +977 95858484</p>
+    </div>
+
+    <div class="footer-social">
+      <h3>Follow Us</h3>
+      <div class="social-links">
+        <p><a href="https://www.facebook.com/" target="_blank">Facebook</a></p>
+        <p><a href="https://www.instagram.com/" target="_blank">Instagram</a></p>
+        <p><a href="https://x.com/" target="_blank">Twitter(X)</a></p>
+      </div>
+    </div>
+  </footer>
+  <!-- Internal JavaScript -->
+  <script>
+    // Variables for cart functionality
+    const cartIndex = document.querySelector(".cart-index");
+    const addToCartButtons = document.querySelectorAll(".addtocart-button");
+    let cartCount = 0;
+
+    // Add to cart functionality
+    addToCartButtons.forEach(button => {
+      button.addEventListener("click", () => {
+        cartCount++;
+        alert("Item added")
+        cartIndex.textContent = cartCount;
+      });
+    });
+  </script>
+</body>
+
+</html>

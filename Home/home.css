@@ -1,0 +1,368 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@500&display=swap'); /* Fonts imported in Nav bar */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap');/* Fonts imported in Product Name*/
+/*Universal selector*/
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", serif; /* Apply default font */
+}
+
+body {
+  background-color: #F5F5F5; /* Change background color for the body */
+}
+
+li, .link-a {
+  font-family: "Raleway", serif; /* Apply font to links */
+  color: white; /* Change text color to white*/
+  font-weight: 500; /* Change font weight */
+  text-decoration: none; /* Remove default underline */
+}
+
+/* Header Section */
+header {
+  background-color: #02171f; /* Change header background color */
+  display: flex; /* Use flexbox for layout */
+  justify-content: space-between; /* Space between elements */
+  align-items: center; /* Align items in center */
+  padding: 30px 10%; /* Add padding */
+  margin-bottom: 1px; /* Add small margin at the bottom */
+}
+
+header img {
+  width: 200px; /* Change logo size */
+}
+
+.nav-company-name {
+  cursor: pointer; /* Make cursor pointer */
+}
+
+.nav-links {
+  list-style: none; /* Remove list styles */
+}
+
+.nav-links a {
+  font-size: 20px; /* Change font size to 20px*/
+  color: white; /* Change text color to white*/
+  text-decoration: none; /* Remove underline */
+}
+
+.nav-links li {
+  display: inline-block; /* Align items horizontally */
+  padding: 0px 20px; /* Add left and right padding */
+}
+
+.nav-links li a {
+  transition: all 0.3s ease 0s; /* Make transition smooth */
+}
+
+.nav-links li a:hover {
+  text-decoration: underline; /* Underline on hover */
+  text-decoration-color: #b68d4c; /* Change underline color */
+  text-underline-offset: 5px; /* Chnge underline position */
+}
+
+.nav-icon {
+  position: relative; /* Position relative for child elements */
+}
+
+.nav-icon span {
+  display: flex;
+  justify-content: center; /* Center horizontally */
+  align-items: center; /* Center vertically */
+  height: 30px; /* Change height */
+  border-radius: 50%; /* Make rounded */
+  width: 30px; /* Change width to 30px*/
+  background-color: #b68d4c; /* Change background color */
+  color: fff; /* Change text color */
+  position: absolute; /* Position absolutely for span */
+  top: 50%; /* Position from top */
+  right: 60px; /* Position from right */
+  font-weight: bold; /* Change font weight */
+}
+
+.nav-icon svg {
+  color: white; /* Change icon color */
+  margin: 10px; /* Add margin */
+  cursor: pointer; /* Pointer cursor */
+}
+
+/* Hero Section Styling */
+.hero-section {
+  height: 100vh; /* Change height to full viewport */
+  width: 100%; /* Change width to 100% */
+  background-image: url("images/hero_background.png"); /* Image as background */
+  background-size: cover; /* Cover the entire section */
+  border-radius: 0px 0px 30px 30px; /* Rounded corners at the bottom */
+  position: relative; /* Position relative for child elements */
+  text-align: center; /* Center text */
+}
+
+/* Style Hero Content */
+.hero-content {
+  position: absolute; /* Position absolutely */
+  bottom: 10%; /* Position from bottom */
+  left: 5%; /* Position from left */
+  text-align: left; /* Align text to the left */
+  color: white; /* Change text color */
+}
+
+.hero-content h1 {
+  font-weight: bold; /* Change font weight */
+  color: #F5F5F5; /* Change text color */
+}
+
+.hero-content h2 {
+  font-family: "Playfair Display", serif; /* Apply custom font */
+}
+
+/* Feature Section */
+.feature-section {
+  text-align: center; /* Center text */
+  padding: 100px 100px 0px 100px; /* Apply padding except for bottom */
+  background-color: white; /* Change background color */
+}
+
+.feature-section h1 {
+  font-size: 2.5rem; /* Change font size */
+  margin-bottom: 20px; /* Add margin at the bottom */
+}
+
+.feature-section p {
+  font-size: 1.2rem; /* Change font size */
+  color: #555; /* Change text color */
+  margin-bottom: 50px; /* Add margin at the bottom */
+}
+
+.feature-title {
+  padding-inline: 120px; /* Add horizontal padding */
+}
+
+.feature-content {
+  margin-top: 30px; /* Add margin at the top */
+  margin-bottom: 30px; /* Add margin at the bottom */
+  display: flex; /* Use flexbox for layout */
+  align-items: center; /* Center items vertically */
+  justify-content: space-between; /* Space between elements */
+}
+
+.title-description {
+  padding-inline: 200px; /* Add horizontal padding */
+}
+
+.feature-detail {
+  flex: 1; /* Take up available space */
+  text-align: left; /* Align text to the left */
+  padding: 50px 100px; /* Add padding */
+}
+
+.feature-detail h2 {
+  font-size: 1.6rem; /* Change font size */
+  margin-bottom: 10px; /* Add margin at the bottom */
+}
+
+.feature-detail p {
+  font-size: 1.3rem; /* Change font size */
+  color: #555; /* Change text color */
+  margin-bottom: 20px; /* Add margin at the bottom */
+}
+
+.feature-img {
+  flex: 1; /* Take up available space */
+  text-align: center; /* Center text */
+}
+
+.feature-img img {
+  width: 100%; /* Change width to 100% */
+  max-width: 400px; /* Change maximum width */
+  border-radius: 20px; /* Rounded corners */
+}
+
+/* Try Now Button */
+.trynow-btn {
+  font-size: large; /* Change font size */
+  background-color: #02171f; /* Change background color */
+  color: #fff; /* Change text color */
+  border: none; /* Remove border */
+  padding: 10px 20px; /* Add padding */
+  border-radius: 5px; /* Rounded corners */
+  cursor: pointer; /* Pointer cursor */
+  margin-right: 10px; /* Add margin to the right */
+  text-decoration: none; /* Remove underline */
+}
+
+.trynow-btn:hover {
+  background-color: #b68d4c; /* Change background color on hover */
+  transform: scale(1.05); /* Slightly scale up on hover */
+}
+
+/* New Arrival Section */
+.newarrival-section {
+  background: #fafafae6; /* Change background color */
+  text-align: center; /* Center text */
+  padding: 20px 0; /* Add padding */
+}
+
+.newarrival {
+  position: relative; /* Position relative for child elements */
+  max-width: 80%; /* Change maximum width */
+  margin: 0 150px; /* Add margin */
+  overflow: hidden; /* Hide overflow */
+}
+
+.carousel {
+  width: 100%; /* Change width to 100% */
+}
+
+.carousel-track {
+  display: flex; /* Use flexbox for layout */
+  transition: transform 0.5s ease-in-out; /* Smooth transition */
+}
+
+.product {
+  text-align: center; /* Center text */
+  min-width: 100%; /* Change minimum width */
+}
+
+.product img {
+  width: 300px; /* Change image width */
+  height: 300px; /* Change image height */
+}
+
+.product h3 {
+  font-size: 1.5rem; /* Change font size */
+  color: #333; /* Change text color */
+  margin: 15px 0 5px; /* Add margin */
+}
+
+.product .price {
+  font-size: 1.2rem; /* Change font size */
+  margin: 15px 0; /* Add margin */
+}
+
+.product .price .old-price {
+  text-decoration: line-through; /* Add line-through for old price */
+  color: #999; /* Change text color */
+  margin-right: 10px; /* Add margin to the right */
+}
+
+.product .price .new-price {
+  color: black; /* Change text color */
+  font-weight: bold; /* Change font weight */
+}
+
+#special-offer {
+  color: black; /* Change text color */
+  font-size: smaller; /* Change smaller font size */
+  font-weight: bold; /* Change font weight */
+}
+
+.product a {
+  display: inline-block; /* Display as inline-block */
+  margin-top: 10px; /* Add margin at the top */
+  padding: 10px 20px; /* Add padding */
+  text-decoration: none; /* Remove underline */
+  color: #fff; /* Change text color */
+  background-color: #000; /* Change background color */
+  border-radius: 5px; /* Rounded corners */
+  font-weight: 600; /* Change font weight */
+  font-size: 1rem; /* Change font size */
+  transition: background-color 0.3s ease; /* Smooth transition */
+}
+
+.product a:hover {
+  background-color: #b68d4c; /* Change background color on hover */
+}
+
+/* Carousel Buttons */
+.carousel-btn {
+  position: absolute; /* Position absolutely */
+  top: 50%; /* Position from top */
+  transform: translateY(-50%); /* Center vertically */
+  background-color: #000; /* Change background color */
+  color: #fff; /* Change text color */
+  border: none; /* Remove border */
+  font-size: 2rem; /* Change font size */
+  cursor: pointer; /* Pointer cursor */
+  padding: 10px; /* Add padding */
+  border-radius: 50%; /* Rounded corners */
+  z-index: 2; /* Change z-index */
+  transition: background-color 0.3s ease; /* Smooth transition */
+}
+
+.carousel-btn:hover {
+  background-color: #333; /* Change background color on hover */
+}
+
+.carousel-btn.prev {
+  left: 10px; /* Position from left */
+}
+
+.carousel-btn.next {
+  right: 10px; /* Position from right */
+}
+
+/* Newsletter Section */
+.newsletter {
+  position: relative;
+  text-align: center;
+  padding: 30px;
+}
+.newsletter h2 {
+  font-size: 6.8vh; /* Large font size for heading */
+  margin: 20px; /* Margin around the heading */
+}
+#newsletter-input {
+  border-radius: 30px 0px 0px 30px; /* Rounded corners on the left */
+  height: 3vh; /* Input height */
+  margin: 0; /* No margin */
+  font-size: 3vh; /* Font size */
+  padding: 5px 20px; /* Padding inside the input */
+  height: 5vh; /* Adjusted height */
+}
+#newsletter-button {
+  border-radius: 0 30px 30px 0; /* Rounded corners on the right */
+  font-size: 3vh; /* Font size */
+  background-color: black; /* Button background color */
+  color: white; /* Button text color */
+  padding: 5px; /* Padding inside the button */
+  cursor: pointer; /* Pointer cursor on hover */
+  border: none; /* No border */
+  transition: background-color 0.3s, transform 0.3s; /* Smooth transition */
+}
+#newsletter-button:hover {
+  background-color: #b68d4c; /* Change background color on hover */
+  transform: scale(1.05); /* Slightly scale up on hover */
+}
+.newsletter-form {
+  display: flex; /* Flexbox layout */
+  justify-content: center; /* Center the form horizontally */
+  font-size: 4vh; /* Font size */
+}
+#message {
+  margin-top: 10px; /* Margin above the message */
+  font-weight: bold; /* Bold text */
+  color: #b68d4c; /* Text color */
+  font-size: 3vh; /* Font size */
+}
+
+/* Footer Section */
+.footer {
+  background-color: #02171f; /*Change Footer background color */
+  color: #fff; /* Change Footer text color */
+  display: flex; /* Flexbox layout */
+  justify-content: space-around; /* Space around items */
+  align-items: center; /* Center items vertically */
+  height: 200px; /* Change Footer height */
+  font-size: 2.2vh; /* Change Font size */
+  margin-top: 30px; /* Margin above the footer */
+  border-radius: 30px 30px 0 0; /* Rounded corners on top */
+}
+footer ul {
+  list-style: none; /* Remove list styles */
+}
+footer a {
+  color: #fff; /* Link text color */
+  text-decoration: none; /* Remove underline */
+}

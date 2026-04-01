@@ -1,0 +1,181 @@
+
+/* Importing fonts for different sections of the website */
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@500&display=swap'); /* Font for Navigation bar */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"); /* Font for general text */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap'); /* Font for product name */
+
+/* General reset for all elements */
+* {
+  font-family: "Poppins", serif; /* Default font */
+  margin: 0; /* Remove default margin */
+  padding: 0; /* Remove default padding */
+}
+
+/* Header Section */
+.header-section {
+  background-color: #02171f; /* Dark background */
+  display: flex; /* Use flexbox for layout */
+  justify-content: space-between; /* Space out items */
+  align-items: center; /* Align items vertically */
+  padding: 30px 10%; /* Padding on top and sides */
+  margin-bottom: 1px; /* Small space below the header */
+}
+
+header img {
+  width: 200px; /* Image width in header */
+}
+
+/* Blog header styling */
+.Blog-header {
+  background-color: #02171f; /* Dark background */
+}
+
+/* Navigation Bar */
+.nav-company-name {
+  cursor: pointer; /* Change cursor on hover */
+}
+
+.nav-links {
+  list-style: none; /* Remove list styling */
+}
+
+.nav-links a {
+  font-size: 20px; /* Set font size for links */
+  color: white; /* Set text color to white */
+  text-decoration: none; /* Remove underline from links */
+}
+
+.nav-links li {
+  display: inline-block; /* Display list items inline */
+  padding: 0px 20px; /* Add padding around each list item */
+}
+
+/* Navigation link hover effects */
+.nav-links li a {
+  transition: all 0.3s ease 0s; /* Smooth transition for hover */
+}
+
+.nav-links li a:hover {
+  text-decoration: underline; /* Add underline on hover */
+  text-decoration-color: #b68d4c; /* Underline color */
+  text-underline-offset: 5px; /* Space between text and underline */
+}
+
+/* Navigation icon (e.g., for mobile menu) */
+.nav-icon {
+  position: relative;
+}
+
+.nav-icon span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 30px;
+  width: 30px;
+  background-color: black; /* Icon background */
+  color: fff; /* Text color (should be `#fff`) */
+  border-radius: 50%; /* Circular shape */
+  position: absolute;
+  top: 50%;
+  right: 60px;
+  font-weight: bold;
+}
+
+/* Navigation icon's SVG color */
+.nav-icon svg {
+  color: white; /* White color for SVG icons */
+  margin: 10px; /* Margin around the icon */
+  cursor: pointer; /* Change cursor on hover */
+}
+
+/* Body Styling */
+body {
+  font-family: "Roboto", serif; /* Set font family */
+  font-weight: 400; /* Normal font weight */
+  font-style: normal; /* Regular style */
+  background-color: #f5f5f5; /* Light background color */
+  margin: 0; /* Remove default margin */
+  padding: 0; /* Remove default padding */
+  height: 100vh; /* Full viewport height */
+}
+
+/* Header Styles */
+header {
+  text-align: center; /* Center text */
+  background-color: #0e34a65a; /* Semi-transparent background */
+  color: #fff; /* White text color */
+  padding: 2rem 1rem; /* Padding around header content */
+  margin-bottom: 1.5rem; /* Space below the header */
+}
+
+/* Blog Section Layout */
+.blog-section {
+  display: flex; /* Flexbox for layout */
+  justify-content: center; /* Center content */
+  flex-wrap: wrap; /* Allow wrapping of items */
+}
+
+/* Blog Item Style */
+.blog-item {
+  color: rgb(9, 49, 144); /* Text color */
+  text-decoration: none; /* Remove underline */
+  width: 400px; /* Set width for each blog item */
+  margin: 30px; /* Margin around each item */
+  padding: 20px; /* Padding inside each item */
+  border: 4px solid #373b37; /* Border color and thickness */
+  border-radius: 10px; /* Rounded corners */
+  display: flex; /* Flexbox for content */
+  flex-direction: column; /* Vertical layout */
+  transition: all 0.2s; /* Smooth transition for hover effects */
+}
+
+/* Hover effect on blog items */
+.blog-item:hover {
+  box-shadow: 0px 0px 0px 10px #2138ac68; /* Shadow on hover */
+  color: #031d37; /* Change text color on hover */
+}
+
+/* Image inside blog items */
+.blog-item img {
+  border-radius: 10px; /* Rounded corners for images */
+}
+
+/* Specific styling for Negative class images */
+.Negative img {
+  width: 400px;
+  margin: -10px;
+  padding-top: 10px;
+}
+
+/* Paragraph styling for blog posts */
+#blog-para {
+  font-size: 20px; /* Set font size for paragraphs */
+}
+
+/* Additional styling for the video section */
+#positive-video {
+  margin-top: 30px; /* Add space above the video section */
+}
+
+/* Specific section for technology-related items */
+#technology-item {
+  padding-top: 35px; /* Add padding above this section */
+}
+.footer {
+  background-color: #02171f;
+  color: #fff;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 200px;
+  font-size: 2.2vh;
+  margin-top: 30px;
+  border-radius: 30px 30px 0 0;
+}
+footer ul {
+  list-style: none;
+}
+footer a {
+  color: #fff;
+  text-decoration: none;
+}

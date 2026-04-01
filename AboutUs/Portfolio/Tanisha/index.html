@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tanisha Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+        <nav id="screen-nav">
+            <div class="logo">Tanisha Shrestha</div>
+            <div>
+                <ul class="nav-links">
+                    <li><a href="#Home">Home</a></li>
+                    <li><a href="#Education">Education</a></li>
+                    <li><a href="#Skills">Skills</a></li>
+                    <li><a href="#Projects">Projects</a></li>
+                    <li><a href="#Contact">Contact</a></li>
+                    <li><a href="../../aboutus.html">Back</a></li>
+                </ul>
+            </div>
+        </nav>
+    
+    <section id="profile">
+        <div class="photo" id="Home">
+            <img src="TanishaShrestha.jpg" alt="Tanisha" style="border-radius: 5%" />
+        </div>
+        <div class="About">
+            <h2 class="title">Tanisha Shrestha</h2>
+            <p class="position">Research Specialist</p>
+            <p>Pursuing BSc(Hons) Computing at Itahari International College.</p>
+        </div>
+    </section>
+
+    <section>
+        <div class="education" id="Education">
+            <h1 class="section-heading" >Education</h1>
+            <div class="education-details">
+                <div class="education-item">
+                    <h4>High School.</h4>
+                    <p>2023 - 2024</p>
+                    <p>Bishnu Memorial Secondary School</p>
+                </div>
+                <div class="education-item">
+                    <h4>Schooling.</h4>
+                    <p>2022</p>
+                    <p>Bishnu Memorial Secondary School</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="skills" id="Skills">
+            <h1 class="section-heading" >Skills</h1>
+            <div class="skills-details">
+                <div class="skills-item">
+                    <h4>HTML5</h4>
+                    <p>web accessibility standards</p>
+                </div>
+                <div class="skills-item">
+                    <h4>CSS3</h4>
+                    <p>animations and CSS Grid </p>
+                </div>
+                <div class="skills-item">
+                    <h4>JavaScript</h4>
+                    <p>functions</p>
+                </div>
+                <div class="skills-item">
+                    <h4>Soft Skills</h4>
+                    <p>Critical thinking,research methodology and reporting</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="projects" id="Projects">
+            <h1 class="section-heading">Projects</h1>
+            <div class="projects-details">
+                <div class="projects-item">
+                    <h4>E-commerce Website</h4>
+                    <p>Interactive and responsive E-commerce site.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="contact" id="Contact">
+            <h1 class="section-heading">Contact</h1>
+            <div class="contact-form">
+                <form id="contactForm"  onsubmit="submitform(event)">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" required />
+
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required />
+
+
+                        <label for="message">Message</label>
+                        <textarea id="message" required></textarea>
+
+
+                        <button type="submit" class="btn">Send Message</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+
+            <div class="footer-section links">
+                <h2>Quick Links</h2>
+                <ul>
+                    <li>
+                        <a href="#Home">Home</a>
+                    </li>
+                    <li>
+                        <a href="#Education">Education</a>
+                    </li>
+                    <li>
+                        <a href="#Skills"> Skills</a>
+                    </li>
+                    <li>
+                        <a href="#Projects"> Projects</a>
+                    </li>
+                    <li>
+                        <a href="#Contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-section footer-contact">
+                <h2>Contact</h2>
+                <p><i class="fas fa-envelope"></i> shresthatanisha@gmail.com</p>
+                <p><i class="fas fa-phone"></i> +977 - 9812322777</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Tanisha Shrestha . All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
